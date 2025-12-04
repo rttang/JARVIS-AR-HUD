@@ -1,0 +1,7 @@
+{
+  "name": "JARVIS AR HUD",
+  "description": "A sci-fi Augmented Reality interface featuring hand-gesture controlled holographic visualization and system diagnostics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
